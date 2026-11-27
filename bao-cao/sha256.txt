@@ -1,0 +1,17 @@
+# SHA-256 (tra tren https://www.virustotal.com/gui/search/<hash>)
+# --- 3 file zip tren repo
+6c8b06f9ae19658ec79f0b1680a6a31abfbf0423477945a49710a8671527bd81  Mege.zip
+14847c51d79ef5986b8dee94545949d1cc246e22c4d00fb26da2937d03f4f41e  Y_LEGEND_REBORN_v2.zip
+bdbad0c81b28e43592488cf0f301648db9a887d3de7c5cde9f4aa1b07ac96992  Yu_Gi_Oh_The_Legend_Reborn_Win_Setup_EN.zip
+# --- 2 bo cai dat (WinRAR SFX)
+8fca36db0731abc5950c74042fe17053ccd855585b8d1aa9c441af5495379bf9  Y_LEGEND_REBORN_v2.zip -> YG0 LEGEND REBORN Setup v2.exe
+03282e738fe38844e0431066044eed23d89bdf27e2d0f25f16fc1960c38802ea  ..._Setup_EN.zip -> Game Files/setup.exe
+# --- file PE ben trong (giong het nhau giua v1 va v2)
+2316127757ce832387e4278fafe4acfa5fe2beb363e77d0bfe74dc47b827edab  LEGEND REBORN v2/Yugi Reborn - Normal.exe
+65df35f6b4194bc29a0cad1cc3f82d4be8b7cc1951b502448c39f2f6e753adbe  LEGEND REBORN v2/Exporter.exe
+dbd9b654ee15e7d8976d67575e1d31214156abe5831a7121036dad788f2857bf  LEGEND REBORN v2/All Cards - UNLOCKER/AllCards.exe
+ea6ea4d4cc90f891915856b0393f99f275c0b6bb2a9e75a6b262117a18a2a469  LEGEND REBORN v2/Mege/bin#/HxD Setup/HxDSetupEN.zip
+628a5f967ca753b878fb9fca53b8de6b5eac9cbc7f5f76d778080f150e1a66da  AllCards.exe (sau khi go UPX - chi de tham khao)
+a326d9b72e6905304de30fa02fd3a087506c99486f5094e8a5c7cc7a5f84e059  HxDSetupEN.zip -> setup.exe (HxD 2009)
+# --- file save mo khoa bai
+e9714dc4d0df04911f0a14dc5fe14f6515faba85a7f80c649904f9f8927d798f  LEGEND REBORN v2/All Cards - UNLOCKER/system.dat
