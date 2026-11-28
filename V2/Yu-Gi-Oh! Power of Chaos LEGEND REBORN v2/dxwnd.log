@@ -1,0 +1,275 @@
+[ DxWnd v2.06.16 log BEGIN: 27-11-2026 16:43:59 ]
+[ Flags= NEEDADMINCAPS MODIFYMOUSE USERGB565 PREVENTMAXIMIZE CLIENTREMAPPING LOCKWINPOS HOOKCHILDWIN KEEPASPECTRATIO INIT16BPP WINDOWIZE SETCOMPATIBILITY REFRESHONREALIZE HOOKENABLED FORCEWINDOWING FIXREFCOUNTER FULLFLIPEMULATION SUPPORTSVGA ENABLEHOTKEYS AEROBOOST REMAPMCI HALFFLIPEMULATION INJECTSUSPENDED OFFSCREENZBUFFER IATWORDALIGNED EMULATEMAXIMIZE HOOKWGLCONTEXT SCALEMAINVIEWPORT EMULATECDAUX POSSIBLYPROTECTED LOCKPIXELFORMAT HOOKDIRECTSHOW SCALEDIRECTSHOW ALTERNATEVRETRACE OUTTRACE LOGTRACE ADDTIMESTAMP ERASELOGFILE OUTDDRAWTRACE OUTWINMESSAGES OUTD3DTRACE OUTDXWINTRACE OUTSYSLIBS OUTGDI ]
+[ 1755316264:1207959696:65554:138543108:4224:65536:32768:33554432:17825796:0:8192:0:128:0:0:0:-2147213312:1048576:0:16 ]
+[00000:000] dxwCore::InitTarget: __COMPAT_LAYER="DetectorsAdminProtection Installer DWM8And16BitMitigation DisableDXMaximizedWindowedMode 256Color VistaRTM HighDpiAware"
+[00000:000] dxwnd.HookInit: CommandLine=""C:\Games\V2\Yu-Gi-Oh! Power of Chaos LEGEND REBORN v2\Yugi Reborn - Normal.exe""
+[00000:000] dxwnd.HookInit: Virtual Desktop: monitors=1 area=(0,0)-(1920,1080)
+[00000:000] dxwnd.HookInit: Forced CDA drive ?:
+[00000:000] dxwCore::MapKeysInit: keymapping[9](altf4)=0x73
+[00000:000] dxwnd.HookInit: id=0 path="c:\games\v2\yu-gi-oh! power of chaos legend reborn v2\yugi reborn - normal.exe" module="" dxversion=Automatic pos=(50,50) size=(640,480) init-max=(800,600) monitor=-1 renderer=3("primary surface") filter="none" scale=(0x0) timestretch=0
+[00000:000] dxwnd.HookInit: OS=(6.0) build=2 platform=2 service pack=
+[00000:000] dxwnd.PrintExactOSVersion: rtl OS=(6.0) build=6000 platform=2 sp=(0.0) version="" suitemask=0x100 name="Windows Vista"
+[00000:000] dxwnd.SetModuleHooks: lib=kernel32 hmodule=0x75da0000
+[00000:000] dxwnd.SetModuleHooks: lib=USER32 hmodule=0x769d0000
+[00000:000] dxwnd.SetModuleHooks: lib=GDI32 hmodule=0x76ce0000
+[00000:000] dxwnd.SetModuleHooks: lib=ADVAPI32 hmodule=0x75d10000
+[00000:000] dxwnd.SetModuleHooks: lib=ole32 hmodule=0x74fd0000
+[00000:000] dxwnd.SetModuleHooks: lib=uxtheme hmodule=0x74b50000
+[00000:000] dxwnd.SetModuleHooks: lib=winmm hmodule=0x743e0000
+[00000:000] dxwnd.SetModuleHooks: lib=VERSION hmodule=0x74c70000
+[00000:000] dxwnd.SetModuleHooks: lib=MSVCRT hmodule=0x77470000
+[00000:000] dxwnd.SetModuleHooks: lib=dwmapi hmodule=0x68fa0000
+[00000:000] dxwnd.SetModuleHooks: lib=shell32 hmodule=0x75f20000
+[00000:000] dxwCore::GetDLLIndex: Registered DLL FileName=KERNEL32.dll
+[00000:000] dxwCore::GetDLLIndex: Registered DLL FileName=USER32.dll
+[00000:047] dxwCore::GetDLLIndex: Registered DLL FileName=GDI32.dll
+[00000:047] dxwCore::GetDLLIndex: Registered DLL FileName=ADVAPI32.dll
+[00000:047] dxwCore::GetDLLIndex: Registered DLL FileName=ole32.dll
+[00000:047] dxwCore::GetDLLIndex: Registered DLL FileName=OLEAUT32.dll
+[00000:047] dxwCore::GetDLLIndex: Registered DLL FileName=WINMM.dll
+[00000:047] dxwCore::GetDLLIndex: Registered DLL FileName=ntdll.dll
+[00000:047] dxwCore::GetDLLIndex: Registered DLL FileName=ntdll.dll
+[00000:047] dxwCore::GetDLLIndex: Registered DLL FileName=KERNELBASE.dll
+[00000:063] dxwCore::GetDLLIndex: Registered DLL FileName=ntdll.dll
+[00000:063] dxwnd.SaveScreenMode: Initial display mode WxH=(1920x1080) BitsPerPel=8
+[00000:063] dxwCore::SetScreenSize: set screen size=(800,600)
+[00000:063] dxwnd.SetBltTransformations: colors=16->8 renderer=3("primary surface") filter=0(none) scaling=(0,0) supported=NO
+[00000:063] dxwnd.InitScreenParameters: size(WxH)=(800x600) RGBBitCount=8
+[00000:063] dxwnd.SignalHookEvent: SetEvent OK
+[00000:266] dxwnd.HookInit: hook completed!
+[00000:266] dxwnd.InjectHook: hooked target="c:\games\v2\yu-gi-oh! power of chaos legend reborn v2\yugi reborn - normal.exe"
+[00000:266] user32.DefWindowProcA[0x200634]: WinMsg=[0x24]WM_GETMINMAXINFO(0,0x1af914) 
+[00000:266] user32.DefWindowProcA: GOT MaxPosition=(-3,-3) MaxSize=(1926,1086)
+[00000:266] user32.DefWindowProcA: SET PREVENTMAXIMIZE MaxPosition=(0,0) MaxSize=(800,600)
+[00000:266] user32.DefWindowProcA: GOT MaxPosition=(0,0) MaxSize=(800,600)
+[00000:266] user32.DefWindowProcA: SET LOCKWINPOS MaxPosition=(50,50) MaxSize=(640,480)
+[00000:266] user32.DefWindowProcA[0x200634]: WinMsg=[0x81]WM_NCCREATE(0,0x1af908) 
+[00000:282] dxwnd.HookInit: window size check (0,0)
+[00000:282] dxwnd.HookInit: id=0 path="c:\games\v2\yu-gi-oh! power of chaos legend reborn v2\yugi reborn - normal.exe" module="" dxversion=Automatic pos=(50,50) size=(640,480) init-max=(800,600) monitor=-1 renderer=3("primary surface") filter="none" scale=(0x0) timestretch=0
+[00000:282] dxwnd.HookInit: OS=(6.0) build=2 platform=2 service pack=
+[00000:282] dxwnd.PrintExactOSVersion: rtl OS=(6.0) build=6000 platform=2 sp=(0.0) version="" suitemask=0x100 name="Windows Vista"
+[00000:282] user32.DefWindowProcA[0x200634]: WinMsg=[0x83]WM_NCCALCSIZE(0,0x1af8f4) 
+[00000:282] user32.DefWindowProcA: WM_NCCALCSIZE wparam=0
+[00000:282] dxwCore::GetDLLIndex: Registered DLL FileName=KERNEL32.dll
+[00000:282] user32.GetSystemMetrics: index=0(SM_CXSCREEN), res=1920
+[00000:282] user32.GetSystemMetrics: fix SM_CXSCREEN=800
+[00000:282] user32.GetSystemMetrics: index=0x1(SM_CYSCREEN), res=1080
+[00000:282] user32.GetSystemMetrics: fix SM_CYSCREEN=600
+[00000:282] user32.SetWindowPos: hwnd=0x200634(FULLSCREEN) insertafter=0 pos=(0,0) dim=(0,0) Flags=0x5(SWP_NOSIZE+NOZORDER)
+[00000:282] user32.DefWindowProcA[0x200634]: WinMsg=[0x46]WM_WINDOWPOSCHANGING(0,0x1afcac)  pos=(50,50) size=(0x0) flags=0x5(SWP_NOSIZE+NOZORDER)
+[00000:282] user32.DefWindowProcA: GOT hwnd=0x200634 pos=(50,50) dim=(0,0) Flags=0x5(SWP_NOSIZE+NOZORDER)
+[00000:282] user32.DefWindowProcA: WM_WINDOWPOSCHANGING fixed size=(0,0)
+[00000:282] dxwCore::GetDLLIndex: Registered DLL FileName=USER32.dll
+[00000:282] user32.DefWindowProcA[0x200634]: WinMsg=[0x46]WM_WINDOWPOSCHANGING(0,0x1afcac)  pos=(0,0) size=(0x0) flags=0x3(SWP_NOSIZE+NOMOVE)
+[00000:282] user32.DefWindowProcA: GOT hwnd=0x200634 pos=(0,0) dim=(0,0) Flags=0x3(SWP_NOSIZE+NOMOVE)
+[00000:282] user32.DefWindowProcA: WM_WINDOWPOSCHANGING fixed size=(0,0)
+[00000:282] user32.DefWindowProcA[0x200634]: WinMsg=[0x1c]WM_ACTIVATEAPP(0x1,0) 
+[00000:282] user32.DefWindowProcA[0x200634]: WinMsg=[0x86]WM_NCACTIVATE(0,0) 
+[00000:282] user32.DefWindowProcA[0x200634]: WinMsg=[0x6]WM_ACTIVATE(0x1,0) 
+[00000:282] user32.DefWindowProcA[0x200634]: WinMsg=[0x46]WM_WINDOWPOSCHANGING(0,0x1af9dc)  pos=(0,0) size=(0x0) flags=0x3(SWP_NOSIZE+NOMOVE)
+[00000:282] user32.DefWindowProcA: GOT hwnd=0x200634 pos=(0,0) dim=(0,0) Flags=0x3(SWP_NOSIZE+NOMOVE)
+[00000:282] user32.DefWindowProcA: WM_WINDOWPOSCHANGING fixed size=(0,0)
+[00000:282] dxwCore::GetDLLIndex: Registered DLL FileName=GDI32.dll
+[00000:282] dxwCore::GetDLLIndex: Registered DLL FileName=ADVAPI32.dll
+[00000:282] dxwCore::GetDLLIndex: Registered DLL FileName=ole32.dll
+[00000:282] dxwCore::GetDLLIndex: Registered DLL FileName=OLEAUT32.dll
+[00000:282] dxwCore::GetDLLIndex: Registered DLL FileName=WINMM.dll
+[00000:282] dxwnd.HookInit: hook completed!
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x281]WM_IME_SETCONTEXT(0x1,0xc000000f) 
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x282]WM_IME_NOTIFY(0x2,0) 
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x7]WM_SETFOCUS(0,0) 
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x47]WM_WINDOWPOSCHANGED(0,0x1afcac)  pos=(50,50) size=(806x635) flags=0x80d(SWP_NOSIZE+NOZORDER+NOREDRAW)
+[00000:297] user32.DefWindowProcA: GOT hwnd=0x200634 pos=(50,50) dim=(806,635) Flags=0x80d(SWP_NOSIZE+NOZORDER+NOREDRAW)
+[00000:297] user32.DefWindowProcA: SET max size=(646x515)
+[00000:297] user32.DefWindowProcA: WM_WINDOWPOSCHANGED fixed size=(646,515)
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x3]WM_MOVE(0,0x520035)  pos=(53,82)
+[00000:297] user32.ShowWindow: hwnd=0x200634, CmdShow=0x5(SW_SHOW)
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x18]WM_SHOWWINDOW(0x1,0) 
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x46]WM_WINDOWPOSCHANGING(0,0x1afce4)  pos=(0,0) size=(0x0) flags=0x43(SWP_NOSIZE+NOMOVE+SHOWWINDOW)
+[00000:297] user32.DefWindowProcA: GOT hwnd=0x200634 pos=(0,0) dim=(0,0) Flags=0x43(SWP_NOSIZE+NOMOVE+SHOWWINDOW)
+[00000:297] user32.DefWindowProcA: WM_WINDOWPOSCHANGING fixed size=(0,0)
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x85]WM_NCPAINT(0x1,0) 
+[00000:297] user32.DefWindowProcA: WM_NCPAINT wparam=0x1
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0xd]WM_GETTEXT(0x200,0x1ae91c) 
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x14]WM_ERASEBKGND(0x35010fc0,0) 
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x47]WM_WINDOWPOSCHANGED(0,0x1afce4)  pos=(50,50) size=(806x635) flags=0x10001843(SWP_NOSIZE+NOMOVE+SHOWWINDOW)
+[00000:297] user32.DefWindowProcA: GOT hwnd=0x200634 pos=(50,50) dim=(806,635) Flags=0x10001843(SWP_NOSIZE+NOMOVE+SHOWWINDOW)
+[00000:297] user32.DefWindowProcA: WM_WINDOWPOSCHANGED fixed size=(806,635)
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x5]WM_SIZE(0,0x2580320)  mode=SIZE_RESTORED size=(800x600)
+[00000:297] user32.DefWindowProcA[0x200634]: WinMsg=[0x3]WM_MOVE(0,0x520035)  pos=(53,82)
+[00000:297] user32.ShowWindow: hwnd=0x200634 res=0(pre. visible=NO)
+[00000:297] user32.SetFocus: hwnd=0x200634 ret=0x200634
+[00000:297] user32.SetWindowLongA: hwnd=0x200634 Index=0xffffffeb(GWL_USERDATA) Val=0x1afe74
+[00000:297] user32.SetWindowLongA: hwnd=0x200634 Index=0xffffffeb Val=0x1afe74 res=0
+[00000:297] ole32.HookOLEClass: FileName=C:\WINDOWS\system32\ddraw.dll hFile=0 Flags=0(NULL) hmodule=0x3480000
+[00000:297] dxwCore::GetDLLIndex: Registered DLL FileName=C:\WINDOWS\system32\ddraw.dll
+[00000:297] ole32.HookOLEClass: push idx=0xa library=C:\WINDOWS\system32\ddraw.dll hdl=0x3480000
+[00000:297] dxwnd.ddSetCompatibility: SetAppCompatData(2,0) ret=0x1(unknown)
+[00000:297] ole32.CoCreateInstance: CLSID_DirectDraw object
+[00000:297] ole32.CoCreateInstance: IID_DirectDraw RIID
+[00000:297] ddraw.DirectDrawCreate: guid=0(NULL) pu=0
+[00000:422] ddraw.DirectDrawCreate: lpdd=0x420dcf8 guid=NULL DDVersion=1
+[00000:422] dxwnd.HookDDSession: Hooking directdraw session dd=0x420dcf8 dxversion=1 thread_id=0xdd8
+[00000:422] IDirectDraw::GetCaps: lpdd=0x420dcf8 c1 c2
+[00000:422] dxwnd.TraceCapsD(D-HW): caps=0x949006c1(DDCAPS_3D+BLT+BLTQUEUE+BLTSTRETCH+GDI+ZBLTS+ALPHA+BLTCOLORFILL+BLTDEPTHFILL+CANBLTSYSMEM) caps2=0xa06ab200(DDCAPS2_NONLOCALVIDMEM+WIDESURFACES+CANFLIPODDEVEN+COPYFOURCC+PRIMARYGAMMA+CANRENDERWINDOWED+FLIPINTERVAL+FLIPNOVSYNC+DYNAMICTEXTURES) palcaps=0() fxcaps=0x154e0(DDFXCAPS_BLTARITHSTRETCHY+BLTMIRRORLEFTRIGHT+BLTMIRRORUPDOWN+BLTSHRINKX+BLTSHRINKY+BLTSTRETCHX+BLTSTRETCHY+BLTFILTER+BLTARITHSTRETCHY) fxalphacaps=0() keycaps=0x200(DDCKEYCAPS_SRCBLT)
+[00000:422] dxwnd.TraceCapsD(D-HW): VidMemTotal=0xffff0000 VidMemFree=0xff807000 ZBufferBitDepths=0(NULL)
+[00000:422] dxwnd.TraceCapsD(D-HW): MaxVisibleOverlays=0 CurrVisibleOverlays=0
+[00000:422] dxwnd.TraceCapsD(D-SW): caps=0xf4c08241(DDCAPS_3D+BLT+BLTSTRETCH+PALETTE+COLORKEY+ALPHA+BLTCOLORFILL+BLTDEPTHFILL+CANCLIP+CANCLIPSTRETCHED+CANBLTSYSMEM) caps2=0x1(DDCAPS2_CERTIFIED) palcaps=0x347(DDPCAPS_4BIT+8BITENTRIES+8BIT+ALLOW256+1BIT+2BIT) fxcaps=0x3fce3(DDFXCAPS_BLTARITHSTRETCHY+BLTMIRRORLEFTRIGHT+BLTMIRRORUPDOWN+BLTSHRINKX+BLTSHRINKXN+BLTSHRINKY+BLTSHRINKYN+BLTSTRETCHX+BLTSTRETCHXN+BLTSTRETCHY+BLTSTRETCHYN+BLTALPHA+BLTFILTER+BLTARITHSTRETCHY) fxalphacaps=0() keycaps=0x200(DDCKEYCAPS_SRCBLT)
+[00000:422] dxwnd.TraceCapsD(D-SW): VidMemTotal=0 VidMemFree=0 ZBufferBitDepths=0x400(DDBD_16)
+[00000:422] dxwnd.TraceCapsD(D-SW): MaxVisibleOverlays=0 CurrVisibleOverlays=0
+[00000:422] IDirectDraw::QueryInterface: ver=1 lpdds=0x420dcf8 REFIID=0x6c14db80(IID_IDirectDraw) obp=0x1aed74
+[00000:422] IDirectDraw::QueryInterface: Got interface for IID_IDirectDraw version 1
+[00000:422] IDirectDraw::QueryInterface: lpdds=0x420dcf8 REFIID=0x6c14db80 obp=0x420dcf8 obj=IID_IDirectDraw version=1 ret=0
+[00000:422] dxwnd.HookDDSession: Hooking directdraw session dd=0x420dcf8 dxversion=1 thread_id=0xdd8
+[00000:422] IDirectDraw::Release: lpdd=0x420dcf8
+[00000:422] IDirectDraw::Release: lpdd=0x420dcf8 ref=0(1)
+[00000:422] ole32.CoCreateInstance: ppv=0x420dcf8->0x34fd3c0
+[00000:422] IDirectDraw::Initialize: lpdd=0x420dcf8 guid=0x2(DDCREATE_EMULATIONONLY)
+[00000:422] IDirectDraw::Initialize: SKIP DDERR_ALREADYINITIALIZED error
+[00000:422] user32.SetRect: rect=(0,0)-(0,0)
+[00000:422] user32.SetRect: rect=(0,0)-(0,0)
+[00000:422] user32.AdjustWindowRect: IN rect=(0,0)-(0,0) style=0xc80000(WS_CAPTION+SYSMENU) menu=0x1
+[00000:422] user32.AdjustWindowRect: OUT rect=(-3,-57)-(3,3)
+[00000:422] user32.AdjustWindowRect: IN rect=(0,0)-(0,0) style=0xc00000(WS_CAPTION) menu=0
+[00000:422] user32.AdjustWindowRect: OUT rect=(-3,-32)-(3,3)
+[00000:438] user32.SetWindowsHookExW: id=0xe(MOUSE_LL) lpfn=0x7bc9c0d0 hmod=0x7bc90000 threadid=0
+[00000:438] user32.SetWindowsHookExW: hhk=0x34b0cb7
+[00000:438] user32.UnhookWindowsHookEx: hhk=0x34b0cb7
+[00000:453] ole32.HookOLEClass: FileName=C:\Windows\SysWOW64\dinput.dll hFile=0 Flags=0(NULL) hmodule=0x7bc90000
+[00000:453] dxwCore::GetDLLIndex: Registered DLL FileName=C:\Windows\SysWOW64\dinput.dll
+[00000:453] ole32.HookOLEClass: push idx=0x16 library=C:\Windows\SysWOW64\dinput.dll hdl=0x7bc90000
+[00000:453] ole32.CoCreateInstance: ppv=0x40cdfbc->0x7bcae38c
+[00000:453] ole32.HookOLEClass: FileName=C:\Windows\SysWOW64\dinput.dll hFile=0 Flags=0(NULL) hmodule=0x7bc90000
+[00000:453] dxwCore::GetDLLIndex: Registered DLL FileName=C:\Windows\SysWOW64\dinput.dll
+[00000:453] ole32.HookOLEClass: push idx=0x16 library=C:\Windows\SysWOW64\dinput.dll hdl=0x7bc90000
+[00000:453] ole32.CoCreateInstance: ppv=0x40cdeec->0x7bcae38c
+[00000:453] ole32.HookOLEClass: FileName=C:\WINDOWS\System32\dsound.dll hFile=0 Flags=0(NULL) hmodule=0x778c0000
+[00000:453] dxwCore::GetDLLIndex: Registered DLL FileName=C:\WINDOWS\System32\dsound.dll
+[00000:453] ole32.HookOLEClass: push idx=0x13 library=C:\WINDOWS\System32\dsound.dll hdl=0x778c0000
+[00000:453] ole32.CoCreateInstance: CLSID_DirectSound object
+[00000:453] ole32.CoCreateInstance: ppv=0x9cb0ac8->0x778c1be4
+[00000:672] IDirectDraw::SetCooperativeLevel: lpdd=0x420dcf8 hwnd=0x200634 dwFlags=0x11(DDSCL_FULLSCREEN+EXCLUSIVE)
+[00000:672] IDirectDraw::SetCooperativeLevel: Actual size=(1920x1080) PixelFormat flags=0x60(DDPF_PALETTEINDEXED8+RGB) BPP=8 RGB=(0,0,0)
+[00000:672] dxwnd.SetBltTransformations: colors=16->8 renderer=3("primary surface") filter=0(none) scaling=(0,0) supported=NO
+[00000:672] IDirectDraw::SetCooperativeLevel: setting new main hwnd=0 -> 0x200634
+[00000:672] dxwCore::SethWnd: setting main win=0x200634 pos=(50,50)-(856,685) res=(800x600)
+[00000:672] dxwCore::SetFullScreen: FULLSCREEN
+[00000:672] IDirectDraw::SetCooperativeLevel: FIXED dwFlags=0x8(DDSCL_NORMAL)
+[00000:672] dxwCore::AdjustWindowFrame: hwnd=0x200634, size=(640,480) coord=0
+[00000:672] dxwCore::AdjustWindowPos: hwnd=0x200634 size=(640,480)
+[00000:672] dxwCore::AdjustWindowPos: hwnd=0x200634 fixed pos=(47,18) size=(646,515)
+[00000:672] user32.DefWindowProcA[0x200634]: WinMsg=[0x46]WM_WINDOWPOSCHANGING(0,0x1ae82c)  pos=(47,18) size=(646x515) flags=0(NULL)
+[00000:672] user32.DefWindowProcA: GOT hwnd=0x200634 pos=(47,18) dim=(646,515) Flags=0(NULL)
+[00000:672] user32.DefWindowProcA: LOCK pos=(47,18) size=(646x515)
+[00000:672] user32.DefWindowProcA: KEEPASPECTRATIO window borders=(6,35)
+[00000:672] user32.DefWindowProcA: WM_WINDOWPOSCHANGING fixed size=(646,515)
+[00000:672] user32.DefWindowProcA[0x200634]: WinMsg=[0x24]WM_GETMINMAXINFO(0,0x1ae4ac) 
+[00000:672] user32.DefWindowProcA: GOT MaxPosition=(-3,-3) MaxSize=(1926,1086)
+[00000:672] user32.DefWindowProcA: SET PREVENTMAXIMIZE MaxPosition=(0,0) MaxSize=(800,600)
+[00000:672] user32.DefWindowProcA: GOT MaxPosition=(0,0) MaxSize=(800,600)
+[00000:672] user32.DefWindowProcA: SET LOCKWINPOS MaxPosition=(50,50) MaxSize=(640,480)
+[00000:672] user32.DefWindowProcA[0x200634]: WinMsg=[0x83]WM_NCCALCSIZE(0x1,0x1ae804) 
+[00000:672] user32.DefWindowProcA[0x200634]: WinMsg=[0x85]WM_NCPAINT(0x1,0) 
+[00000:672] user32.DefWindowProcA[0x200634]: WinMsg=[0xd]WM_GETTEXT(0x200,0x1ad49c) 
+[00000:688] user32.DefWindowProcA[0x200634]: WinMsg=[0x47]WM_WINDOWPOSCHANGED(0,0x1ae82c)  pos=(47,18) size=(646x515) flags=0x4(SWP_NOZORDER)
+[00000:688] user32.DefWindowProcA: GOT hwnd=0x200634 pos=(47,18) dim=(646,515) Flags=0x4(SWP_NOZORDER)
+[00000:688] user32.DefWindowProcA: LOCK pos=(47,18) size=(646x515)
+[00000:688] user32.DefWindowProcA: WM_WINDOWPOSCHANGED fixed size=(646,515)
+[00000:688] user32.DefWindowProcA[0x200634]: WinMsg=[0x3]WM_MOVE(0,0x320032)  pos=(50,50)
+[00000:688] user32.DefWindowProcA[0x200634]: WinMsg=[0x5]WM_SIZE(0,0x1e00280)  mode=SIZE_RESTORED size=(640x480)
+[00000:688] dxwCore::ShowBanner: hwnd=0x200634 win=(47,18)-(693,533) banner size=(1600x120)
+[00002:219] dxwCore::HookWindowProc: HOOK hwnd=0x200634 WindowProc=0x567110->0x100dc6f0
+[00002:219] dxwCore::FixWindowFrame: hwnd=0x200634 foreground=0x200634 style=0
+[00002:219] dxwCore::SethWnd: setting main win=0x200634 pos=(47,18)-(693,533) res=(800x600)
+[00002:219] IDirectDraw::SetCooperativeLevel: ret=0(DD_OK)
+[00002:219] IDirectDraw::SetDisplayMode: lpdd=0x420dcf8 dwWidth=800 dwHeight=600 dwBPP=16
+[00002:219] IDirectDraw::SetDisplayMode: LOCKPIXELFORMAT bpp=16->16
+[00002:219] dxwCore::SetScreenSize: set screen size=(800,600)
+[00002:219] dxwCore::AdjustWindowFrame: hwnd=0x200634, size=(800,600) coord=0
+[00002:219] dxwCore::AdjustWindowPos: hwnd=0x200634 size=(800,600)
+[00002:219] dxwCore::AdjustWindowPos: hwnd=0x200634 fixed pos=(47,18) size=(646,515)
+[00002:219] dxwCore::HookWindowProc: hwnd=0x200634 WindowProc HOOK already in place
+[00002:219] dxwnd.SetPixFmt: BPP=16 Use565=1 NoAlpha=0
+[00002:219] dxwnd.SetPixFmt:  PixelFormat flags=0x40(DDPF_RGB) BPP=16 RGB=(0xf800,0x7e0,0x1f)
+[00002:219] dxwnd.SetBltTransformations: colors=16->8 renderer=3("primary surface") filter=0(none) scaling=(0,0) supported=NO
+[00002:219] IDirectDraw::SetDisplayMode: mode=EMULATE  PixelFormat flags=0x40(DDPF_RGB) BPP=16 RGB=(0xf800,0x7e0,0x1f) ret=OK
+[00002:219] IDirectDraw::CreateSurface: lpdd=0x420dcf8 SurfaceDesc: size=108 [CreateSurface] Flags=0x1(DDSD_CAPS) Caps=0x200(DDSCAPS_PRIMARYSURFACE)
+[00002:219] IDirectDraw::CreateSurface: MODE INITIALIZED mode=3(EMULATED)
+[00002:219] IDirectDraw::CreateSurface: building primary surface
+[00002:219] dxwnd.BuildPrimaryEmu: lpdd=0x420dcf8 pCreateSurface=0x54a45860 lpddsd=0x1aea4c version=1
+[00002:219] dxwnd.SetPixFmt: BPP=16 Use565=1 NoAlpha=0
+[00002:219] dxwnd.SetPixFmt:  PixelFormat flags=0x40(DDPF_RGB) BPP=16 RGB=(0xf800,0x7e0,0x1f)
+[00002:219] dxwnd.BuildPrimaryEmu: DDSD_PIXELFORMAT  PixelFormat flags=0x40(DDPF_RGB) BPP=16 RGB=(0xf800,0x7e0,0x1f)
+[00002:219] dxwnd.BuildPrimaryEmu: SurfaceDesc: size=108 [Primary] Flags=0x1007(DDSD_CAPS+HEIGHT+WIDTH+PIXELFORMAT) Width=800 Height=600 Caps=0x840(DDSCAPS_OFFSCREENPLAIN+SYSTEMMEMORY)  PixelFormat flags=0x40(DDPF_RGB) BPP=16 RGB=(0xf800,0x7e0,0x1f)
+[00002:219] dxwnd.BuildPrimaryEmu: created PRIMARY DDSPrim=0x420e378
+[00002:219] dxwnd.HookDDSurface: Hooking surface dds=0x420e378 dxversion=1 prim=0x1 thread_id=0xdd8
+[00002:219] dxwnd.BuildRealSurfaces: lpdd=0x420dcf8 pCreateSurface=0x54a45860 version=1
+[00002:219] dxwnd.BuildRealSurfaces: SurfaceDesc: size=108 [EmuPrim] Flags=0x1(DDSD_CAPS) Caps=0x200(DDSCAPS_PRIMARYSURFACE)
+[00002:219] IDirectDraw::CreatePalette: lpdd=0x420dcf8 dwFlags=0x4(DDPCAPS_8BIT)
+[00002:219] IDirectDraw::CreatePalette: OK lpddp=0x420dc78
+[00002:219] dxwnd.HookDDPalette: Hooking directdraw palette dd=0x420dc78
+[00002:219] IDirectDrawSurface::SetPalette: lpdds=0x420dbb8 lpddp=0x420dc78
+[00002:219] IDirectDrawSurface::SetPalette: OK
+[00002:219] IDirectDrawSurface::QueryInterface: ver=1 lpdds=0x420e0f8(emu.PRIM) REFIID=0(IID_IUnknown) obp=0x1adb20
+[00002:219] IDirectDrawSurface::QueryInterface: Got interface for (unknown) version 0
+[00002:219] IDirectDrawSurface::QueryInterface: lpdds=0x420e0f8 REFIID=0 obp=0x420e0f8 obj=(unknown) version=0 ret=0
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e0f8(emu.PRIM)
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e0f8(emu.PRIM) ref=2
+[00002:219] dxwnd.BuildRealSurfaces: created new DDSEmu_Prim=0x420e0f8
+[00002:219] dxwnd.InitDSScreenParameters: version=1 Actual  PixelFormat flags=0x40(DDPF_RGB) BPP=32 RGB=(0xff0000,0xff00,0xff)
+[00002:219] dxwnd.SetBltTransformations: colors=16->32 renderer=3("primary surface") filter=0(none) scaling=(0,0) supported=YES
+[00002:219] dxwnd.BuildRealSurfaces: SurfaceDesc: size=108 [EmuBack] Flags=0x7(DDSD_CAPS+HEIGHT+WIDTH) Width=800 Height=600 Caps=0x840(DDSCAPS_OFFSCREENPLAIN+SYSTEMMEMORY)
+[00002:219] IDirectDrawSurface::QueryInterface: ver=1 lpdds=0x420e178(emu.BACK) REFIID=0(IID_IUnknown) obp=0x1adb5c
+[00002:219] IDirectDrawSurface::QueryInterface: Got interface for (unknown) version 0
+[00002:219] IDirectDrawSurface::QueryInterface: lpdds=0x420e178 REFIID=0 obp=0x420e178 obj=(unknown) version=0 ret=0
+[00002:219] IDirectDrawSurface::QueryInterface: ver=1 lpdds=0x420e0f8(emu.PRIM) REFIID=0(IID_IUnknown) obp=0x1adb58
+[00002:219] IDirectDrawSurface::QueryInterface: Got interface for (unknown) version 0
+[00002:219] IDirectDrawSurface::QueryInterface: lpdds=0x420e0f8 REFIID=0 obp=0x420e0f8 obj=(unknown) version=0 ret=0
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e0f8(emu.PRIM)
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e0f8(emu.PRIM) ref=2
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e178(emu.BACK)
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e178(emu.BACK) ref=1
+[00002:219] IDirectDrawSurface::SetPalette: lpdds=0x420e178 lpddp=0x420dc78
+[00002:219] IDirectDrawSurface::SetPalette: OK
+[00002:219] dxwnd.BuildRealSurfaces: created new DDSEmu_Back=0x420e178
+[00002:219] IDirectDraw::CreateSurface: created DDSPrim=0x420e378
+[00002:219] IDirectDraw::CreateSurface: created DDSEmu_Prim=0x420e0f8 DDSEmu_Back=0x420e178
+[00002:219] IDirectDrawSurface::GetSurfaceDesc: lpdds=0x420e378 lpddsd=0x1ae940
+[00002:219] IDirectDrawSurface::GetSurfaceDesc: lpdds=0x420e378(PRIM) SurfaceDesc: size=108 (PRIM) Flags=0x100f(DDSD_CAPS+HEIGHT+WIDTH+PITCH+PIXELFORMAT) Width=800 Height=600 Pitch=1600 Caps=0x840(DDSCAPS_OFFSCREENPLAIN+SYSTEMMEMORY)  PixelFormat flags=0x40(DDPF_RGB) BPP=16 RGB=(0xf800,0x7e0,0x1f)
+[00002:219] IDirectDrawSurface::GetSurfaceDesc: FIXED lpdds=0x420e378 SurfaceDesc: size=108 (PRIM) Flags=0x100f(DDSD_CAPS+HEIGHT+WIDTH+PITCH+PIXELFORMAT) Width=800 Height=600 Pitch=1600 Caps=0xc230(DDSCAPS_FLIP+FRONTBUFFER+PRIMARYSURFACE+VIDEOMEMORY+VISIBLE)  PixelFormat flags=0x40(DDPF_RGB) BPP=16 RGB=(0xf800,0x7e0,0x1f)
+[00002:219] IDirectDrawSurface::QueryInterface: ver=1 lpdds=0x420e378(PRIM) REFIID=0(IID_IUnknown) obp=0x1ae8dc
+[00002:219] IDirectDrawSurface::QueryInterface: Got interface for (unknown) version 0
+[00002:219] IDirectDrawSurface::QueryInterface: lpdds=0x420e378 REFIID=0 obp=0x420e378 obj=(unknown) version=0 ret=0
+[00002:219] IDirectDrawSurface::QueryInterface: MOVE caps=0x200(DDSCAPS_PRIMARYSURFACE)
+[00002:219] IDirectDrawSurface::QueryInterface: ver=1 lpdds=0x420e0f8(emu.PRIM) REFIID=0(IID_IUnknown) obp=0x1ae8d8
+[00002:219] IDirectDrawSurface::QueryInterface: Got interface for (unknown) version 0
+[00002:219] IDirectDrawSurface::QueryInterface: lpdds=0x420e0f8 REFIID=0 obp=0x420e0f8 obj=(unknown) version=0 ret=0
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e0f8(emu.PRIM)
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e0f8(emu.PRIM) ref=2
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e378(PRIM)
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e378(PRIM) ref=1
+[00002:219] IDirectDrawSurface::QueryInterface: ver=1 lpdds=0x420e378(PRIM) REFIID=0(IID_IUnknown) obp=0x1ae950
+[00002:219] IDirectDrawSurface::QueryInterface: Got interface for (unknown) version 0
+[00002:219] IDirectDrawSurface::QueryInterface: lpdds=0x420e378 REFIID=0 obp=0x420e378 obj=(unknown) version=0 ret=0
+[00002:219] IDirectDrawSurface::QueryInterface: MOVE caps=0x200(DDSCAPS_PRIMARYSURFACE)
+[00002:219] IDirectDrawSurface::QueryInterface: ver=1 lpdds=0x420e0f8(emu.PRIM) REFIID=0(IID_IUnknown) obp=0x1ae94c
+[00002:219] IDirectDrawSurface::QueryInterface: Got interface for (unknown) version 0
+[00002:219] IDirectDrawSurface::QueryInterface: lpdds=0x420e0f8 REFIID=0 obp=0x420e0f8 obj=(unknown) version=0 ret=0
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e0f8(emu.PRIM)
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e0f8(emu.PRIM) ref=2
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e378(PRIM)
+[00002:219] IDirectDrawSurface::Release: lpdds=0x420e378(PRIM) ref=1
+[00002:219] IDirectDrawSurface::Lock: lpdds=0x420e378(PRIM) flags=0(DDLOCK_SURFACEMEMORYPTR) lpDDSurfaceDesc=0x1ae9cc rect=(NULL)
+[00002:235] user32.SetRect: rect=(0,0)-(800,600)
+[00002:235] IDirectDrawSurface::QueryInterface: ver=1 lpdds=0x420e378(PRIM) REFIID=0(IID_IUnknown) obp=0x1ae95c
+[00002:235] IDirectDrawSurface::QueryInterface: Got interface for (unknown) version 0
+[00002:235] IDirectDrawSurface::QueryInterface: lpdds=0x420e378 REFIID=0 obp=0x420e378 obj=(unknown) version=0 ret=0
+[00002:235] IDirectDrawSurface::QueryInterface: MOVE caps=0x200(DDSCAPS_PRIMARYSURFACE)
+[00002:235] IDirectDrawSurface::QueryInterface: ver=1 lpdds=0x420e0f8(emu.PRIM) REFIID=0(IID_IUnknown) obp=0x1ae958
+[00002:235] IDirectDrawSurface::QueryInterface: Got interface for (unknown) version 0
+[00002:235] IDirectDrawSurface::QueryInterface: lpdds=0x420e0f8 REFIID=0 obp=0x420e0f8 obj=(unknown) version=0 ret=0
+[00002:235] IDirectDrawSurface::Release: lpdds=0x420e0f8(emu.PRIM)
+[00002:235] IDirectDrawSurface::Release: lpdds=0x420e0f8(emu.PRIM) ref=2
+[00002:235] IDirectDrawSurface::Release: lpdds=0x420e378(PRIM)
+[00002:235] IDirectDrawSurface::Release: lpdds=0x420e378(PRIM) ref=1
+[00002:235] IDirectDrawSurface::Unlock: lpdds=0x420e378(PRIM) lpvoid=0

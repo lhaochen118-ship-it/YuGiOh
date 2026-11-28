@@ -1,0 +1,13 @@
+reaction/reaction06.bmp	600000	// キャラ,表示位置
+null.bmp	020023	// コマ左上座標
+null.bmp	138023	// コマ右上座標
+null.bmp	020599	// コマ左下座標
+null.bmp	138599	// コマ右下座標
+
+null.bmp	3	// 眼アニメ種類
+reaction/reaction06_eyes1.bmp	051240	// 眼,表示位置
+reaction/reaction06_eyes2.bmp	051240	// 眼,表示位置
+null.bmp	0	// なし
+null.bmp
+null.bmp
+

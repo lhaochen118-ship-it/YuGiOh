@@ -1,0 +1,10 @@
+// 座標値を3桁ずつ表記
+summon/0000.yga		// 背景
+summon/0000.bmp			195008		// マスク
+summon/yugi_#00.bmp	000000		// JOEY
+null.bmp	0	// 目中
+null.bmp	0	// 目大
+summon/m_0.bmp	244280	// 口中
+summon/m_1.bmp	244280	// 口大
+summon/0000.bmp	// セリフ
+

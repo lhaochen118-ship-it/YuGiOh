@@ -1,0 +1,8 @@
+00006001 Normal Spell
+00006401 Field Spell
+00006601 Equip Spell
+00006801 Continuous Spell
+00006A01 Quick-Play Spell
+
+00005021 Normal Trap
+00005821 Continuous Trap

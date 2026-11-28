@@ -1,0 +1,8 @@
+LP_123.bmp	130023561	// 数字（右上座標を３桁ずつ X,Y2P,Y1P）
+rengame_sito.yga	028013			// クリスタル（右上座標を３桁ず X,Y2P,Y1P）
+rengame_siuoga	022801801	// クリスタル（右上座標を３桁ず X,Y2P,Y1P）
+re
+lp_jobu1.bmp	1014571/ 数自分メーター
+lp_aote1.bmp	1014049/ 数相手メーター
+lp_jobu2.bmp	1042573
+lp_aote2.bmp	1042045

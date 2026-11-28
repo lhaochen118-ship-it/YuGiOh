@@ -1,0 +1,93 @@
+-Spirit of Flames : 64 54 45 88
+-Blaster, Dragon Ruler of Infernos : B4 30 16 8E
+
+-Aqua Spirit : 78 40 E5 68
+-Tidal, Dragon Ruler of Waterfalls : C8 08 16 6E
+
+-Garuda the Wind Spirit : 78 40 05 C9
+-Tempest, Dragon Ruler of Storms : DC E0 15 CE
+
+-The Rock Spirit : 64 54 65 A8
+-Redox, Dragon Ruler of Boulders : 2C 41 15 AE
+
+-Maryokutai : 5A B4 E4 66
+-Breaker the Magical Warrior (with 1900 ATK) : 64 7C 25 49
+
+-Blue-Eyed Silver Zombie : 46 B4 20 46
+-Cave Dragon : 0A 90 15 C8
+
+-Princess of Tsurugi : 46 B4 F4 C6
+-Bowganian : 64 04 75 5E
+
+-Electromagnetic Bagworm : 8C 28 A4 26
+-Dark Jeroid : 96 F0 34 48
+
+-Liquid Beast : 50 BE E0 66 / or / 50 BE E0 7E
+-Labradorite Dragon : F0 00 10 4C
+
+-Supporter in the Shadows : 64 C8 F0 A6
+-Trance the Magic Swordsman : 14 08 22 AD
+
+
+
+-Dimensional Warrior : 64 F0 F4 A8
+-D.D. Warrior Lady : A0 2C F5 28
+
+-Blocker : B4 AA 70 48
+-Brotherhood of the Fire Fist - Swallow : 50 90 C5 8A
+
+-Boneheimer : 28 AA E0 66
+-Brotherhood of the Fire Fist - Dragon : 28 68 C5 88
+
+-Binding Chain : 6E C8 10 27
+-Brotherhood of the Fire Fist - Snake : 3C 68 C5 88
+
+-Bombardment Beetle : 5A 50 A4 C4
+-Brotherhood of the Fire Fist - Bear : 78 40 C5 88
+
+-Armed Ninja : 1E 3C F4 A2
+-Brotherhood of the Fire Fist - Gorilla : 64 40 C5 88
+
+-Key Mace : 1E 50 10 23
+-Brotherhood of the Fire Fist - Caribou : C8 DC C4 88
+
+-Mushroom Man #2 : 50 FA F4 A6
+-Skull Archfiend of Lightning : 78 F4 35 4C
+
+-Eldeen : 64 BE 20 27
+-Endymion the Master Magician : AA 1C 26 4F
+
+-Dharma Cannon : 32 B4 70 44
+-Emperor of Prophecy : C8 CC 25 4B
+
+-Holograh : 46 DC 70 A6
+-High Priestess of Prophecy : D2 F4 25 2F
+
+-One Who hunts Souls : 64 DC C0 A8
+-Prophecy Destroyer : 78 F4 25 4D
+
+-Moon Envoy : 64 DC F0 28
+-Metabo-Shark : 32 68 85 68
+
+-Alinsection : 46 BE A0 A6
+-Hyper-Ancient Shark Megalodon : 82 44 86 70
+
+-Sleeping Lion : AA 8C B0 A8
+-Sharkraken : D2 E0 85 6C
+
+-Shovel Crusher : 78 B4 70 A6
+-Snowdust Dragon : B4 30 16 70
+
+-Fairy Guardian : 64 C8 14 C7
+-Emperor Sem : DC 04 35 28
+
+-Dark Bat : 64 C8 00 C7
+-Evilswarm Zahak : 55 72 15 48
+
+-Hane-Hane : 32 5A B4 A4
+-Evilswarm Hraesvelg : B9 E6 04 49
+
+-Dragon Statue : 5A DC F0 A6
+-Evilswarm Salamandra (with 2150 ATK) : 5F AE 95 48
+
+

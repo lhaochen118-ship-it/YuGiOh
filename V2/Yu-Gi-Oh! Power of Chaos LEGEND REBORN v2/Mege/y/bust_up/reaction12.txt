@@ -1,0 +1,12 @@
+reaction/reaction12.bmp	250000	// キャラ,表示位置
+null.bmp	125020	// コマ左上座標
+null.bmp	435090	// コマ右上座標
+null.bmp	000551	// コマ左下座標
+null.bmp	435551	// コマ右下座標
+
+null.bmp	2	// 両眼アニメ種類
+reaction/reaction12_eyes1.bmp	174211	// 両眼,表示位置
+reaction/reaction12_eyes2.bmp	174211	// 両眼,表示位置
+null.bmp	1	// 口アニメ種類
+reaction/reaction12_kuti1.bmp	167323	// 口,表示位置
+reaction/reaction12_kuti2.bmp	167323	// 口,表示位置

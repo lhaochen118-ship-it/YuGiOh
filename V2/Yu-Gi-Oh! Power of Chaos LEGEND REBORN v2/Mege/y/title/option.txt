@@ -1,0 +1,18 @@
+// 座標は絶対座標
+joey_menu_op_?.bmp		000000	// OPTIONプレート
+
+// フォーカス
+op_?_win_win.bmp	100480	// WINDOW
+op_?_win_full.bmp	160513	// FULLSCREEN
+op_?_win_16.bmp		086535	// 16BIT
+op_?_win_24.bmp		186535	// 24BIT
+op_?_win_32.bmp		285535	// 32BIT
+op_?_cardset0.bmp	429384	// FULL
+op_?_cardset1.bmp	581382	// JOEY
+op_limited.bmp		557514	// LIMITED
+null.bmp
+
+// スクロールバー
+op_sound.bmp	070399	// 左
+op_sound.bmp	405399	// 右
+op_sound.bmp	021025	// サイズ(ボタン、ポジション)

@@ -1,0 +1,47 @@
+#KONAMI.bmp		// konami
+#JPN_LOGO.bmp	// jpn
+#dolby.bmp		// dolby
+
+TRIAL01?.bmp		// trial版
+TITLE_V?.bmp	// jump版(未使用)
+
+TITLE_1_?.bmp	// 製品版
+joey_logo.bmp	216034	// タイトルロゴ
+
+menu_?_ani0.bmp	220320
+menu_?_ani1.bmp	220320
+menu_?_ani2.bmp
+menu_?_ani3.bmp
+menu_?_ani4.bmp
+menu_?_ani5.bmp
+menu_?_ani6.bmp
+
+menu_?_d_ani0.bmp	220320
+menu_?_d_ani1.bmp	220320
+menu_?_d_ani2.bmp
+menu_?_d_ani3.bmp
+menu_?_d_ani4.bmp
+menu_?_d_ani5.bmp
+menu_?_d_ani6.bmp
+
+//	拡張
+mask0.yga
+joey_title_m1.bmp	216034
+koutaku0.bmp
+mask0.yga
+joey_title_m2.bmp	216034
+koutaku0.bmp
+
+//	レベル
+d_lv0.bmp		334431
+d_lv_d1.bmp		26
+d_lv_d2.bmp
+d_lv_u1.bmp
+d_lv_u2.bmp
+lv_?_down.bmp	604433
+lv_?_up.bmp		604433
+
+//	LAN
+load_deck_?.bmp		200370	//	かばんメニュー
+loadon_this_?.bmp	040070	//	これ
+loadon_other_?.bmp	260070	//	あれ
