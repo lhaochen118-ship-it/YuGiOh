@@ -57,10 +57,10 @@ foreach ($k in $compatKeys) {
 # 3. Exclusions cua Windows Defender
 $mp = Get-MpPreference
 foreach ($e in @($mp.ExclusionPath)) {
-    if ($e -and $e -match 'dxwnd|\\Games\\V2|\\Games$|Yu-Gi-Oh|\\Repo') { Add-Muc 'ExPath' $e '' }
+    if ($e -and $e -match 'dxwnd|_build|\\Games\\V2|\\Games$|Yu-Gi-Oh|\\Repo') { Add-Muc 'ExPath' $e '' }
 }
 foreach ($e in @($mp.ExclusionProcess)) {
-    if ($e -and $e -match 'dxwnd|Yugi Reborn') { Add-Muc 'ExProc' $e '' }
+    if ($e -and $e -match 'dxwnd|_build|Yugi Reborn') { Add-Muc 'ExProc' $e '' }
 }
 
 # 4. DirectPlay (va nhom Legacy Components bat kem)
